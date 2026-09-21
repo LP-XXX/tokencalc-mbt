@@ -1,0 +1,6 @@
+import {
+  "xy200303/tokencalc-mbt" @lib,
+  "moonbitlang/core/env",
+}
+
+pkgtype(kind: "executable")
