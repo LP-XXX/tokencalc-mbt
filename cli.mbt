@@ -19,7 +19,7 @@ pub fn run_cli(argv : Array[String]) -> Int {
 
 ///|
 fn print_help() -> Unit {
-  println("tokencalc-mbt — LLM token estimate CLI")
+  println(cli_message("tokencalc-mbt — LLM token estimate CLI"))
   println("usage:")
   println("  moon run cmd/main -- demo")
   println("  moon run cmd/main -- count-text --model gpt-4o-mini --text \"hello\"")
@@ -35,7 +35,7 @@ fn run_count_text(args : ArrayView[String]) -> Int {
   let model = flags.get("model").unwrap_or("gpt-4o-mini")
   let text = flags.get("text").unwrap_or("")
   if text == "" {
-    println("missing --text")
+    println(cli_message("missing --text"))
     return 2
   }
   let result = count_text(model, text)

@@ -1,0 +1,10 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh\n"
+
+msgid "tokencalc-mbt — LLM token estimate CLI"
+msgstr "tokencalc-mbt — 大语言模型词元估算命令行工具"
+
+msgid "missing --text"
+msgstr "缺少 --text 参数"

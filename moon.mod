@@ -24,3 +24,7 @@ keywords = ["llm", "token", "openai", "anthropic", "gemini", "moonbit"]
 preferred_target = "wasm-gc"
 
 description = "MoonBit port of tokencalc: unify LLM token counting across OpenAI, Anthropic, and Gemini payloads."
+
+import {
+  "LP-XXX/moonmo@0.1.0",
+}
